@@ -1,6 +1,6 @@
 Welcome to the DeskWeather wiki!
 
-* [Arduino](https://github.com/bobbyahines/DeskWeather/wiki/Arduino)
+* [[Arduino | Arduino]]
   * Parts List
   * Hardware Configuration
   * Software Configuration
