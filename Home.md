@@ -1,12 +1,12 @@
 Welcome to the DeskWeather wiki!
 
-* Arduino
+* [Arduino](https://github.com/bobbyahines/DeskWeather/wiki/Arduino)
   * Parts List
   * Hardware Configuration
   * Software Configuration
   * Code
 
-* Raspeberry Pi
+* [Raspeberry Pi](https://github.com/bobbyahines/DeskWeather/wiki/RaspberryPi)
   * Parts List
   * Hardware Configuration
   * Software Configuration
