@@ -6,7 +6,7 @@ Welcome to the DeskWeather wiki!
   * Software Configuration
   * Code
 
-* [Raspeberry Pi](https://github.com/bobbyahines/DeskWeather/wiki/RaspberryPi)
+* [[Raspeberry Pi | RaspberryPi]]
   * Parts List
   * Hardware Configuration
   * Software Configuration
