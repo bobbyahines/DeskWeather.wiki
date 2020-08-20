@@ -1,5 +1,7 @@
 # Arduino
 
+***
+
 ## Parts List
 
 ### Arduino:
@@ -13,6 +15,8 @@
 * DHT11 Temp/Humidity v2 (DFRobot)
 * ML8511 UV Sensor v1 (DFRobot)
 * SEN0114 Moisture Sensor v2 (DFRobot)
+
+***
 
 ## Hardware Configuration
 
@@ -32,5 +36,7 @@ Connect to Analog Port 0 (zero).
 
 #### SEN0114 Moisture Sensor
 Connect to Analog Port 1 (one).
+
+***
 
 ## Software Configuration
