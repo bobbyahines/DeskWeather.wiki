@@ -1,6 +1,6 @@
 # Arduino
 
-Introduction note...
+The following notes list the set up I used to complete the prototyping for this project. There are many different ways to skin this proverbial cat, so other shields, boards, and sensors may be substituted here when the libraries are compatible. 
 
 ***
 
