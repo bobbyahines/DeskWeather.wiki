@@ -22,12 +22,22 @@ Download/Imager/etc, and write the image to your Micro SD card.
 #### On First Startup:
 
 1. Eject the SD Card from your host machine, put it into the raspberry pi, and boot it up.  It will undergo one or more reboots as it resizes the file system and makes it's first auto configuration.  
-2. Once the desktop loads (for the first time only), use the automated menu to configure country, timezone, keyboard, change password, set screen size, WiFi network login, and OS software updates.
-3. Reboot
+2. Once the desktop loads (for the first time only), use the automated menu to configure country, timezone, keyboard, change password, set screen size, WiFi network login, and OS software updates. Note that the software updates will take 10 minutes or more. 
+3. Open the Raspberry Menu in the upper left corner of your screen, go to Preferences, and select Raspberry Pi Configuration. Apply the following settings:  
+* System Tab  
+  * Boot: To CLI  
+  * Network at Boot: Wait for network  
+  * Splash screen: Disable  
+* Interfaces  
+  * SSH: Enable
+  * Serial Port: Enable  
+4. Reboot
 
-#### Configure WiFi Network:
+#### Configure SSH Server:
 
-##### Login to an Available WiFi network.
-Once the pi is back up again, configure and connect to an available WiFi network by clicking the WiFi symbol in the upper right of your screen.
+1. Enable SSH Server by entering 
+
+1. Make a `.ssh` folder for your pi user in the home directory (/home/pi/.ssh): `mkdir -p /home/pi/.ssh`  
+2. Create a text file in the ~/.ssh/ directory called `authorized_keys`.
 
 
