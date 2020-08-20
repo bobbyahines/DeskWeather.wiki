@@ -1,5 +1,7 @@
 # Arduino
 
+Introduction note...
+
 ***
 
 ## Parts List
