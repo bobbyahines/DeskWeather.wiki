@@ -42,3 +42,5 @@ Connect to Analog Port 1 (one).
 ***
 
 ## Software Configuration
+
+The ATMega328P chip on the Uno already contains its boot instructions, and is awaiting operational instructions to be loaded via the serial cable.
