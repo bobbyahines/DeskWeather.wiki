@@ -4,6 +4,7 @@
 
 * [[Arduino | Arduino]]
 * [[Raspeberry Pi Zero | RaspberryPiZero]]
+* [[Serial USB Connection | SerialUsb]]
 
 ##TODO:
 * Do CLI device setup instructions
