@@ -2,22 +2,22 @@
 
 ## Parts List
 * Raspberry Pi Zero W (Wifi)
-* 5v power supply, micro USB
-* Micro USB (male) to Full size USB (female) Converter
-* Micro SD card 16gb+
+* Pi Zero W Basic Starter Kit:
+  * 5v, 2.5A micro USB power supply
+  * Micro USB OTG Cable
+  * USB Hub
+  * Micro HDMI cable
+  * Micro SD card 16gb+
+* Monitor, keyboard, and mouse.
 
 ## Hardware Configuration
 
-There are two ways to set up the pi for this project: standard, and headless (no monitor or keyboard/mouse). The headless version is mildly tricky, and I don't want to leave you trouble shooting, nor do I want to rewrite what other tutorials have written. Instead we'll use the native setup features that come with the OS, then trim the setup back to a headless form. You'll need access to keyboard/mouse via a USB hub, an HDMI adapter (big to mini), and a 5v power source (all the are parts contained in the more complete starter kits). 
-
-The sensors are being controlled by the Arduino, and the Raspi is using the Arduino as a serial device, so once setup is complete, power and usb are the only hardware needed for the pi (other than its Micro SD card).
+The sensors will be controlled by the Arduino, and the Raspberry Pi will use the Arduino as a serial device. Once setup is complete, power and a serial communication cable are the only hardware needed for the pi (other than its Micro SD card). For prototyping, plug in the Pi as a tiny PC, complete with monitor, keyboard, and mouse.
 
 ## Software Configuration
 
 ### Operating System
-While you can use most any linux distro for this, I chose the default 32-bit Debian with Raspberry Pi Desktop. As briefly mentioned in the Hardware Configuration section, this lets us vantage the GUI for an easy set up. Find `.zip` files of available OS images here: https://www.raspberrypi.org/downloads/raspbian/
-
-Download/Imager/etc, and write the image to your Micro SD card.
+While you can use most any linux distro for this, I chose the default 32-bit Debian with Raspberry Pi Desktop. This lets us vantage the GUI for an easy set up, then later we can scale back the OS for "headless" use. Find `.zip` files of available OS images here: https://www.raspberrypi.org/downloads/raspbian/. Download/Imager/etc, and write the image to your Micro SD card.
 
 #### On First Startup:
 
@@ -35,6 +35,21 @@ Download/Imager/etc, and write the image to your Micro SD card.
 
 ##### Note: sometimes it takes a couple reboots, and a couple times setting boot to CLI for it to... "stick." Once it is booting to the CLI, running `startx` at any prompt will start the Desktop GUI.
 
-#### Configure SSH Server:
+### Arduino IDE
 
-On boot to the CLI, if you look up a few lines on the screen, the IP address will be revealed.
+We install the arduino IDE onto the Pi so that it can act as an Arduino programmer over the Serial USB cable. On a current version Pi 4 we could just `apt install arduino`, but that package is only compatible with ARMv7 while the Raspi Zero is ARMv6. So a manual install it is: 
+
+1. Go to https://www.arduino.cc/en/Main/Software and download the Linux ARM 32 bits version.
+2. Decompress the to your `/home/pi` directory.
+3. Enter its directory folder, and run `./install.sh`.
+4. Next run `./arduino-linux-setup.sh`.
+5. Start the ArduinoIDE. A desktop icon will have been placed for convenience.
+
+Note: Errors are sometimes thrown during these installs. Frankly, I ignore them. I've never had one rise to the point of corrupting the installs.
+
+6. With the IDE running, open the `Tools` menu and select `Manage Libraries...`.
+7. Once the list finishes updating, filter by the phrase `Adafruit`.
+8. Install the libraries for:
+  * `Adafruit Unified Sensor`, by Adafruit
+  * `DHT sensor library`, by Adafruit
+  * `ArduinoJson`, by Benoit Blanchon
