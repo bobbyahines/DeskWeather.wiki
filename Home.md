@@ -6,6 +6,10 @@
 * [[Raspeberry Pi Zero | RaspberryPiZero]]
 * [[Serial USB Connection | SerialUsb]]
 
+## Software Applications
+* [[Arduino App| ArduinoApp]]
+* [[Raspberry Pi App | RaspberryPiApp]]
+
 ##TODO:
-* Do CLI device setup instructions
+* Do CLI/Headless device setup instructions
 * ...
