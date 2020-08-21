@@ -1,4 +1,4 @@
-# Raspberry Pi
+# Raspberry Pi Zero W Setup
 
 ## Parts List
 * Raspberry Pi Zero W (Wifi)
@@ -48,8 +48,8 @@ We install the arduino IDE onto the Pi so that it can act as an Arduino programm
 Note: Errors are sometimes thrown during these installs. Frankly, I ignore them. I've never had one rise to the point of corrupting the installs.
 
 6. With the IDE running, open the `Tools` menu and select `Manage Libraries...`.
-7. Once the list finishes updating, filter by the phrase `Adafruit`.
-8. Install the libraries for:
+7. Install the libraries for:
   * `Adafruit Unified Sensor`, by Adafruit
   * `DHT sensor library`, by Adafruit
   * `ArduinoJson`, by Benoit Blanchon
+8. Reboot.
