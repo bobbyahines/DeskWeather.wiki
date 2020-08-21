@@ -3,12 +3,8 @@
 ## Device Set Up
 
 * [[Arduino | Arduino]]
-  * Parts List
-  * Hardware Configuration
-  * Software Configuration
+* [[Raspeberry Pi Zero | RaspberryPiZero]]
 
-* [[Raspeberry Pi | RaspberryPi]]
-  * Parts List
-  * Hardware Configuration
-  * Software Configuration  
-
+##TODO:
+* Do CLI device setup instructions
+* ...
